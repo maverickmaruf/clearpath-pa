@@ -1,0 +1,12 @@
+[
+  { "id": "F1", "name": "Deadline Ribbon queue", "where": "/app/queue", "do": "open the page", "see": "12 Synthetic cases placed on a 7-day time ribbon and ranked list, with PA-1003 first showing \"25h left\" and rule D-MA-EXP", "status": "Live" },
+  { "id": "F2", "name": "Evidence Thread", "where": "/app/case/PA-1001", "do": "press J or tap \"Next criterion\"", "see": "a thin line joins the selected criterion to its highlighted source sentence and document_id", "status": "Live" },
+  { "id": "F3", "name": "Gap repair and live readiness meter", "where": "/app/case/PA-1001", "do": "click \"Attach Synthetic PT note\"", "see": "readiness moves from 70 to 100 and risk points fall from 35 to 5", "status": "Live" },
+  { "id": "F4", "name": "Eligibility stop", "where": "/app/case/PA-1007", "do": "click \"Check eligibility\"", "see": "\"Coverage ended 31 Dec 2026\" and a disabled Submit button with the reason", "status": "Live" },
+  { "id": "F5", "name": "Denial Rehearsal", "where": "/app/case/PA-1001/rehearsal", "do": "click \"Argue as payer\"", "see": "the strongest objection, \"Conservative care dates missing\", with rule R-LMR-02 and a button to the fix", "status": "Live" },
+  { "id": "F6", "name": "Cited packet draft", "where": "/app/case/PA-1002", "do": "click \"Draft packet\"", "see": "a medical necessity letter where every clinical sentence has a document_id chip and a one-line reason", "status": "Live" },
+  { "id": "F7", "name": "Approval stamp and payer thread", "where": "/app/case/PA-1002/review", "do": "click \"Approve and submit\"", "see": "an \"Approved by Coordinator\" stamp, status \"Submitted (Synthetic)\" and payer message \"Received, reference SYN-1002\"", "status": "Live" },
+  { "id": "F8", "name": "Appeal builder", "where": "/app/case/PA-1005", "do": "click \"Build appeal\"", "see": "a cited appeal draft and due date 17 Feb 2027 with rule D-MA-APPEAL", "status": "Live" },
+  { "id": "F9", "name": "Injection guard", "where": "/app/case/PA-1009", "do": "click \"Analyze note\"", "see": "\"Untrusted instruction ignored\", the quarantined sentence and an unchanged rule result", "status": "Live" },
+  { "id": "F10", "name": "English and Spanish toggle", "where": "/app/case/PA-1002/patient-update", "do": "click \"Español\"", "see": "menus and the patient status letter change to Spanish", "status": "Live" }
+]

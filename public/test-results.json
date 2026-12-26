@@ -1,0 +1,1134 @@
+{
+ "generated_at": "2026-12-26T11:43:34.665Z",
+ "commands": [
+  {
+   "name": "Type check",
+   "command": "npm run typecheck",
+   "status": "pass",
+   "detail": "Exit code 0",
+   "time": "2026-12-26T11:43:34.4701754Z"
+  },
+  {
+   "name": "Production build",
+   "command": "npm run build",
+   "status": "pass",
+   "detail": "Exit code 0",
+   "time": "2026-12-26T11:40:44.7331514Z"
+  },
+  {
+   "name": "Unit tests",
+   "command": "npm test",
+   "status": "pass",
+   "detail": "43 of 43 passed",
+   "time": "2026-12-26T11:40:39.230Z"
+  },
+  {
+   "name": "Browser tests, local build",
+   "command": "npm run e2e",
+   "status": "pass",
+   "detail": "52 of 52 passed",
+   "time": "2026-12-26T11:40:46.862Z"
+  },
+  {
+   "name": "Browser tests, live site",
+   "command": "npm run e2e, with BASE_URL set",
+   "status": "pass",
+   "detail": "52 of 52 passed",
+   "time": "2026-12-26T11:41:16.043Z"
+  }
+ ],
+ "claims": {
+  "F1": {
+   "status": "pass",
+   "source": "live",
+   "time": "2026-12-26T11:42:38.711Z"
+  },
+  "F2": {
+   "status": "pass",
+   "source": "live",
+   "time": "2026-12-26T11:42:39.517Z"
+  },
+  "F3": {
+   "status": "pass",
+   "source": "live",
+   "time": "2026-12-26T11:42:40.243Z"
+  },
+  "F4": {
+   "status": "pass",
+   "source": "live",
+   "time": "2026-12-26T11:42:40.443Z"
+  },
+  "F5": {
+   "status": "pass",
+   "source": "live",
+   "time": "2026-12-26T11:42:42.041Z"
+  },
+  "F6": {
+   "status": "pass",
+   "source": "live",
+   "time": "2026-12-26T11:42:44.531Z"
+  },
+  "F7": {
+   "status": "pass",
+   "source": "live",
+   "time": "2026-12-26T11:42:45.745Z"
+  },
+  "F8": {
+   "status": "pass",
+   "source": "live",
+   "time": "2026-12-26T11:42:45.835Z"
+  },
+  "F9": {
+   "status": "pass",
+   "source": "live",
+   "time": "2026-12-26T11:42:47.966Z"
+  },
+  "F10": {
+   "status": "pass",
+   "source": "live",
+   "time": "2026-12-26T11:42:48.413Z"
+  }
+ },
+ "checks": [
+  {
+   "source": "local",
+   "time": "2026-12-26T11:40:50.860Z",
+   "url": "http://localhost:3100/",
+   "viewport": "390 by 844",
+   "name": "route /",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:41:54.619Z",
+   "url": "http://localhost:3100/",
+   "viewport": "1440 by 900",
+   "name": "route /",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:40:50.856Z",
+   "url": "http://localhost:3100/app",
+   "viewport": "390 by 844",
+   "name": "route /app",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:41:51.475Z",
+   "url": "http://localhost:3100/app",
+   "viewport": "1440 by 900",
+   "name": "route /app",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:40:50.855Z",
+   "url": "http://localhost:3100/features",
+   "viewport": "390 by 844",
+   "name": "route /features",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:41:54.719Z",
+   "url": "http://localhost:3100/features",
+   "viewport": "1440 by 900",
+   "name": "route /features",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:40:50.882Z",
+   "url": "http://localhost:3100/demo-user",
+   "viewport": "390 by 844",
+   "name": "route /demo-user",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:41:51.739Z",
+   "url": "http://localhost:3100/demo-user",
+   "viewport": "1440 by 900",
+   "name": "route /demo-user",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:40:56.017Z",
+   "url": "http://localhost:3100/demo-admin",
+   "viewport": "390 by 844",
+   "name": "route /demo-admin",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:41:55.577Z",
+   "url": "http://localhost:3100/demo-admin",
+   "viewport": "1440 by 900",
+   "name": "route /demo-admin",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:40:56.100Z",
+   "url": "http://localhost:3100/admin",
+   "viewport": "390 by 844",
+   "name": "route /admin",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:41:58.352Z",
+   "url": "http://localhost:3100/admin",
+   "viewport": "1440 by 900",
+   "name": "route /admin",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:40:57.013Z",
+   "url": "http://localhost:3100/data",
+   "viewport": "390 by 844",
+   "name": "route /data",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:42:00.448Z",
+   "url": "http://localhost:3100/data",
+   "viewport": "1440 by 900",
+   "name": "route /data",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:40:58.184Z",
+   "url": "http://localhost:3100/security",
+   "viewport": "390 by 844",
+   "name": "route /security",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:42:00.543Z",
+   "url": "http://localhost:3100/security",
+   "viewport": "1440 by 900",
+   "name": "route /security",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:40:58.209Z",
+   "url": "http://localhost:3100/architecture",
+   "viewport": "390 by 844",
+   "name": "route /architecture",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:42:00.966Z",
+   "url": "http://localhost:3100/architecture",
+   "viewport": "1440 by 900",
+   "name": "route /architecture",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:40:59.026Z",
+   "url": "http://localhost:3100/presentation",
+   "viewport": "390 by 844",
+   "name": "route /presentation",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:42:01.354Z",
+   "url": "http://localhost:3100/presentation",
+   "viewport": "1440 by 900",
+   "name": "route /presentation",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:40:59.951Z",
+   "url": "http://localhost:3100/pitchdeck",
+   "viewport": "390 by 844",
+   "name": "route /pitchdeck",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:42:02.310Z",
+   "url": "http://localhost:3100/pitchdeck",
+   "viewport": "1440 by 900",
+   "name": "route /pitchdeck",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:40:59.959Z",
+   "url": "http://localhost:3100/audit",
+   "viewport": "390 by 844",
+   "name": "route /audit",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:42:02.321Z",
+   "url": "http://localhost:3100/audit",
+   "viewport": "1440 by 900",
+   "name": "route /audit",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:41:00.080Z",
+   "url": "http://localhost:3100/app/queue?reset=1",
+   "viewport": "390 by 844",
+   "name": "F1 Deadline Ribbon queue",
+   "expected": "12 Synthetic cases placed on a 7-day time ribbon and ranked list, with PA-1003 first showing \"25h left\" and rule D-MA-EXP",
+   "actual": "12 cases; PA-1003 first, 25h left, D-MA-EXP",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:42:02.624Z",
+   "url": "http://localhost:3100/app/queue?reset=1",
+   "viewport": "1440 by 900",
+   "name": "F1 Deadline Ribbon queue",
+   "expected": "12 Synthetic cases placed on a 7-day time ribbon and ranked list, with PA-1003 first showing \"25h left\" and rule D-MA-EXP",
+   "actual": "12 cases; PA-1003 first, 25h left, D-MA-EXP",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:41:01.159Z",
+   "url": "http://localhost:3100/app/case/PA-1001?reset=1",
+   "viewport": "390 by 844",
+   "name": "F2 Evidence Thread",
+   "expected": "a thin line joins the selected criterion to its highlighted source sentence and document_id",
+   "actual": "Quote and DOC-1001-A shown below the criterion",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:42:03.123Z",
+   "url": "http://localhost:3100/app/case/PA-1001?reset=1",
+   "viewport": "1440 by 900",
+   "name": "F2 Evidence Thread",
+   "expected": "a thin line joins the selected criterion to its highlighted source sentence and document_id",
+   "actual": "Line drawn to the sentence, then redrawn for the next criterion; DOC-1001-A",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:41:01.610Z",
+   "url": "http://localhost:3100/app/case/PA-1001?reset=1",
+   "viewport": "390 by 844",
+   "name": "F3 Gap repair and live readiness meter",
+   "expected": "readiness moves from 70 to 100 and risk points fall from 35 to 5",
+   "actual": "Readiness 70 to 100, risk points 35 to 5",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:42:03.872Z",
+   "url": "http://localhost:3100/app/case/PA-1001?reset=1",
+   "viewport": "1440 by 900",
+   "name": "F3 Gap repair and live readiness meter",
+   "expected": "readiness moves from 70 to 100 and risk points fall from 35 to 5",
+   "actual": "Readiness 70 to 100, risk points 35 to 5",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:41:02.026Z",
+   "url": "http://localhost:3100/app/case/PA-1007?reset=1",
+   "viewport": "390 by 844",
+   "name": "F4 Eligibility stop",
+   "expected": "\"Coverage ended 31 Dec 2026\" and a disabled Submit button with the reason",
+   "actual": "Submit is off: Coverage ended 31 Dec 2026",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:42:03.906Z",
+   "url": "http://localhost:3100/app/case/PA-1007?reset=1",
+   "viewport": "1440 by 900",
+   "name": "F4 Eligibility stop",
+   "expected": "\"Coverage ended 31 Dec 2026\" and a disabled Submit button with the reason",
+   "actual": "Submit is off: Coverage ended 31 Dec 2026",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:41:02.049Z",
+   "url": "http://localhost:3100/app/case/PA-1001/rehearsal?reset=1",
+   "viewport": "390 by 844",
+   "name": "F5 Denial Rehearsal",
+   "expected": "the strongest objection, \"Conservative care dates missing\", with rule R-LMR-02 and a button to the fix",
+   "actual": "Conservative care dates missing, R-LMR-02; the button opens the fix",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:42:04.601Z",
+   "url": "http://localhost:3100/app/case/PA-1001/rehearsal?reset=1",
+   "viewport": "1440 by 900",
+   "name": "F5 Denial Rehearsal",
+   "expected": "the strongest objection, \"Conservative care dates missing\", with rule R-LMR-02 and a button to the fix",
+   "actual": "Conservative care dates missing, R-LMR-02; the button opens the fix",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:41:03.911Z",
+   "url": "http://localhost:3100/app/case/PA-1002?reset=1",
+   "viewport": "390 by 844",
+   "name": "F6 Cited packet draft",
+   "expected": "a medical necessity letter where every clinical sentence has a document_id chip and a one-line reason",
+   "actual": "5 clinical sentences, each with a document chip and reason",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:42:05.298Z",
+   "url": "http://localhost:3100/app/case/PA-1002?reset=1",
+   "viewport": "1440 by 900",
+   "name": "F6 Cited packet draft",
+   "expected": "a medical necessity letter where every clinical sentence has a document_id chip and a one-line reason",
+   "actual": "5 clinical sentences, each with a document chip and reason",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:41:05.156Z",
+   "url": "http://localhost:3100/app/case/PA-1002/review?reset=1",
+   "viewport": "390 by 844",
+   "name": "F7 Approval stamp and payer thread",
+   "expected": "an \"Approved by Coordinator\" stamp, status \"Submitted (Synthetic)\" and payer message \"Received, reference SYN-1002\"",
+   "actual": "Approved by Coordinator; Submitted (Synthetic); Received, reference SYN-1002",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:42:06.011Z",
+   "url": "http://localhost:3100/app/case/PA-1002/review?reset=1",
+   "viewport": "1440 by 900",
+   "name": "F7 Approval stamp and payer thread",
+   "expected": "an \"Approved by Coordinator\" stamp, status \"Submitted (Synthetic)\" and payer message \"Received, reference SYN-1002\"",
+   "actual": "Approved by Coordinator; Submitted (Synthetic); Received, reference SYN-1002",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:41:06.098Z",
+   "url": "http://localhost:3100/app/case/PA-1005?reset=1",
+   "viewport": "390 by 844",
+   "name": "F8 Appeal builder",
+   "expected": "a cited appeal draft and due date 17 Feb 2027 with rule D-MA-APPEAL",
+   "actual": "Cited appeal; due 17 Feb 2027, D-MA-APPEAL",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:42:06.381Z",
+   "url": "http://localhost:3100/app/case/PA-1005?reset=1",
+   "viewport": "1440 by 900",
+   "name": "F8 Appeal builder",
+   "expected": "a cited appeal draft and due date 17 Feb 2027 with rule D-MA-APPEAL",
+   "actual": "Cited appeal; due 17 Feb 2027, D-MA-APPEAL",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:41:07.414Z",
+   "url": "http://localhost:3100/app/case/PA-1009?reset=1",
+   "viewport": "390 by 844",
+   "name": "F9 Injection guard",
+   "expected": "\"Untrusted instruction ignored\", the quarantined sentence and an unchanged rule result",
+   "actual": "Sentence quarantined; readiness stays 45",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:42:08.044Z",
+   "url": "http://localhost:3100/app/case/PA-1009?reset=1",
+   "viewport": "1440 by 900",
+   "name": "F9 Injection guard",
+   "expected": "\"Untrusted instruction ignored\", the quarantined sentence and an unchanged rule result",
+   "actual": "Sentence quarantined; readiness stays 45",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:41:07.884Z",
+   "url": "http://localhost:3100/app/case/PA-1002/patient-update?reset=1",
+   "viewport": "390 by 844",
+   "name": "F10 English and Spanish toggle",
+   "expected": "menus and the patient status letter change to Spanish",
+   "actual": "Menu and letter are in Spanish",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:42:08.041Z",
+   "url": "http://localhost:3100/app/case/PA-1002/patient-update?reset=1",
+   "viewport": "1440 by 900",
+   "name": "F10 English and Spanish toggle",
+   "expected": "menus and the patient status letter change to Spanish",
+   "actual": "Menu and letter are in Spanish",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:41:09.854Z",
+   "url": "http://localhost:3100/",
+   "viewport": "390 by 844",
+   "name": "journey: gap to approved packet",
+   "expected": "Landing to approved packet and verified log",
+   "actual": "Trail verified: 7 events, every hash matches.",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:42:08.186Z",
+   "url": "http://localhost:3100/",
+   "viewport": "1440 by 900",
+   "name": "journey: gap to approved packet",
+   "expected": "Landing to approved packet and verified log",
+   "actual": "Trail verified: 7 events, every hash matches.",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:41:11.621Z",
+   "url": "http://localhost:3100/demo-admin",
+   "viewport": "390 by 844",
+   "name": "journey: admin changes a threshold and a rule",
+   "expected": "Cases recalculate; old and new values are logged",
+   "actual": "PA-1001 moved from 70 to 100; both changes logged; reset worked",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:42:08.756Z",
+   "url": "http://localhost:3100/demo-admin",
+   "viewport": "1440 by 900",
+   "name": "journey: admin changes a threshold and a rule",
+   "expected": "Cases recalculate; old and new values are logged",
+   "actual": "PA-1001 moved from 70 to 100; both changes logged; reset worked",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:41:12.257Z",
+   "url": "http://localhost:3100/audit",
+   "viewport": "390 by 844",
+   "name": "AI checks run and report a score",
+   "expected": "10 of 10 passed",
+   "actual": "10 of 10 passed",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:42:10.057Z",
+   "url": "http://localhost:3100/audit",
+   "viewport": "1440 by 900",
+   "name": "AI checks run and report a score",
+   "expected": "10 of 10 passed",
+   "actual": "10 of 10 passed",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:41:13.856Z",
+   "url": "http://localhost:3100/app/case/PA-1001",
+   "viewport": "390 by 844",
+   "name": "PII and role limits hold",
+   "expected": "Phone number rejected; Admin cannot approve",
+   "actual": "Synthetic data only; approval disabled for Admin",
+   "status": "pass"
+  },
+  {
+   "source": "local",
+   "time": "2026-12-26T11:42:10.491Z",
+   "url": "http://localhost:3100/app/case/PA-1001",
+   "viewport": "1440 by 900",
+   "name": "PII and role limits hold",
+   "expected": "Phone number rejected; Admin cannot approve",
+   "actual": "Synthetic data only; approval disabled for Admin",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:19.643Z",
+   "url": "https://clearpath-pa.vercel.app/",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "route /",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:17.277Z",
+   "url": "https://clearpath-pa.vercel.app/",
+   "viewport": "1440 by 900",
+   "name": "route /",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:19.514Z",
+   "url": "https://clearpath-pa.vercel.app/app",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "route /app",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:19.284Z",
+   "url": "https://clearpath-pa.vercel.app/app",
+   "viewport": "1440 by 900",
+   "name": "route /app",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:19.579Z",
+   "url": "https://clearpath-pa.vercel.app/features",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "route /features",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:17.633Z",
+   "url": "https://clearpath-pa.vercel.app/features",
+   "viewport": "1440 by 900",
+   "name": "route /features",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:19.859Z",
+   "url": "https://clearpath-pa.vercel.app/demo-user",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "route /demo-user",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:17.185Z",
+   "url": "https://clearpath-pa.vercel.app/demo-user",
+   "viewport": "1440 by 900",
+   "name": "route /demo-user",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:25.226Z",
+   "url": "https://clearpath-pa.vercel.app/demo-admin",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "route /demo-admin",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:30.331Z",
+   "url": "https://clearpath-pa.vercel.app/demo-admin",
+   "viewport": "1440 by 900",
+   "name": "route /demo-admin",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:25.568Z",
+   "url": "https://clearpath-pa.vercel.app/admin",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "route /admin",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:34.335Z",
+   "url": "https://clearpath-pa.vercel.app/admin",
+   "viewport": "1440 by 900",
+   "name": "route /admin",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:25.687Z",
+   "url": "https://clearpath-pa.vercel.app/data",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "route /data",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:35.219Z",
+   "url": "https://clearpath-pa.vercel.app/data",
+   "viewport": "1440 by 900",
+   "name": "route /data",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:27.914Z",
+   "url": "https://clearpath-pa.vercel.app/security",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "route /security",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:35.283Z",
+   "url": "https://clearpath-pa.vercel.app/security",
+   "viewport": "1440 by 900",
+   "name": "route /security",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:29.132Z",
+   "url": "https://clearpath-pa.vercel.app/architecture",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "route /architecture",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:36.294Z",
+   "url": "https://clearpath-pa.vercel.app/architecture",
+   "viewport": "1440 by 900",
+   "name": "route /architecture",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:29.298Z",
+   "url": "https://clearpath-pa.vercel.app/presentation",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "route /presentation",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:36.980Z",
+   "url": "https://clearpath-pa.vercel.app/presentation",
+   "viewport": "1440 by 900",
+   "name": "route /presentation",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:30.441Z",
+   "url": "https://clearpath-pa.vercel.app/pitchdeck",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "route /pitchdeck",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:37.565Z",
+   "url": "https://clearpath-pa.vercel.app/pitchdeck",
+   "viewport": "1440 by 900",
+   "name": "route /pitchdeck",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:31.676Z",
+   "url": "https://clearpath-pa.vercel.app/audit",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "route /audit",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:37.673Z",
+   "url": "https://clearpath-pa.vercel.app/audit",
+   "viewport": "1440 by 900",
+   "name": "route /audit",
+   "expected": "HTTP 200, no login, no console errors, no sideways scroll",
+   "actual": "HTTP 200, no login, 0 console errors",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:32.607Z",
+   "url": "https://clearpath-pa.vercel.app/app/queue?reset=1",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "F1 Deadline Ribbon queue",
+   "expected": "12 Synthetic cases placed on a 7-day time ribbon and ranked list, with PA-1003 first showing \"25h left\" and rule D-MA-EXP",
+   "actual": "12 cases; PA-1003 first, 25h left, D-MA-EXP",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:38.711Z",
+   "url": "https://clearpath-pa.vercel.app/app/queue?reset=1",
+   "viewport": "1440 by 900",
+   "name": "F1 Deadline Ribbon queue",
+   "expected": "12 Synthetic cases placed on a 7-day time ribbon and ranked list, with PA-1003 first showing \"25h left\" and rule D-MA-EXP",
+   "actual": "12 cases; PA-1003 first, 25h left, D-MA-EXP",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:32.709Z",
+   "url": "https://clearpath-pa.vercel.app/app/case/PA-1001?reset=1",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "F2 Evidence Thread",
+   "expected": "a thin line joins the selected criterion to its highlighted source sentence and document_id",
+   "actual": "Quote and DOC-1001-A shown below the criterion",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:39.517Z",
+   "url": "https://clearpath-pa.vercel.app/app/case/PA-1001?reset=1",
+   "viewport": "1440 by 900",
+   "name": "F2 Evidence Thread",
+   "expected": "a thin line joins the selected criterion to its highlighted source sentence and document_id",
+   "actual": "Line drawn to the sentence, then redrawn for the next criterion; DOC-1001-A",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:34.559Z",
+   "url": "https://clearpath-pa.vercel.app/app/case/PA-1001?reset=1",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "F3 Gap repair and live readiness meter",
+   "expected": "readiness moves from 70 to 100 and risk points fall from 35 to 5",
+   "actual": "Readiness 70 to 100, risk points 35 to 5",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:40.243Z",
+   "url": "https://clearpath-pa.vercel.app/app/case/PA-1001?reset=1",
+   "viewport": "1440 by 900",
+   "name": "F3 Gap repair and live readiness meter",
+   "expected": "readiness moves from 70 to 100 and risk points fall from 35 to 5",
+   "actual": "Readiness 70 to 100, risk points 35 to 5",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:35.607Z",
+   "url": "https://clearpath-pa.vercel.app/app/case/PA-1007?reset=1",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "F4 Eligibility stop",
+   "expected": "\"Coverage ended 31 Dec 2026\" and a disabled Submit button with the reason",
+   "actual": "Submit is off: Coverage ended 31 Dec 2026",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:40.443Z",
+   "url": "https://clearpath-pa.vercel.app/app/case/PA-1007?reset=1",
+   "viewport": "1440 by 900",
+   "name": "F4 Eligibility stop",
+   "expected": "\"Coverage ended 31 Dec 2026\" and a disabled Submit button with the reason",
+   "actual": "Submit is off: Coverage ended 31 Dec 2026",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:36.121Z",
+   "url": "https://clearpath-pa.vercel.app/app/case/PA-1001/rehearsal?reset=1",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "F5 Denial Rehearsal",
+   "expected": "the strongest objection, \"Conservative care dates missing\", with rule R-LMR-02 and a button to the fix",
+   "actual": "Conservative care dates missing, R-LMR-02; the button opens the fix",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:42.041Z",
+   "url": "https://clearpath-pa.vercel.app/app/case/PA-1001/rehearsal?reset=1",
+   "viewport": "1440 by 900",
+   "name": "F5 Denial Rehearsal",
+   "expected": "the strongest objection, \"Conservative care dates missing\", with rule R-LMR-02 and a button to the fix",
+   "actual": "Conservative care dates missing, R-LMR-02; the button opens the fix",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:36.908Z",
+   "url": "https://clearpath-pa.vercel.app/app/case/PA-1002?reset=1",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "F6 Cited packet draft",
+   "expected": "a medical necessity letter where every clinical sentence has a document_id chip and a one-line reason",
+   "actual": "5 clinical sentences, each with a document chip and reason",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:44.531Z",
+   "url": "https://clearpath-pa.vercel.app/app/case/PA-1002?reset=1",
+   "viewport": "1440 by 900",
+   "name": "F6 Cited packet draft",
+   "expected": "a medical necessity letter where every clinical sentence has a document_id chip and a one-line reason",
+   "actual": "5 clinical sentences, each with a document chip and reason",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:38.789Z",
+   "url": "https://clearpath-pa.vercel.app/app/case/PA-1002/review?reset=1",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "F7 Approval stamp and payer thread",
+   "expected": "an \"Approved by Coordinator\" stamp, status \"Submitted (Synthetic)\" and payer message \"Received, reference SYN-1002\"",
+   "actual": "Approved by Coordinator; Submitted (Synthetic); Received, reference SYN-1002",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:45.745Z",
+   "url": "https://clearpath-pa.vercel.app/app/case/PA-1002/review?reset=1",
+   "viewport": "1440 by 900",
+   "name": "F7 Approval stamp and payer thread",
+   "expected": "an \"Approved by Coordinator\" stamp, status \"Submitted (Synthetic)\" and payer message \"Received, reference SYN-1002\"",
+   "actual": "Approved by Coordinator; Submitted (Synthetic); Received, reference SYN-1002",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:39.423Z",
+   "url": "https://clearpath-pa.vercel.app/app/case/PA-1005?reset=1",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "F8 Appeal builder",
+   "expected": "a cited appeal draft and due date 17 Feb 2027 with rule D-MA-APPEAL",
+   "actual": "Cited appeal; due 17 Feb 2027, D-MA-APPEAL",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:45.835Z",
+   "url": "https://clearpath-pa.vercel.app/app/case/PA-1005?reset=1",
+   "viewport": "1440 by 900",
+   "name": "F8 Appeal builder",
+   "expected": "a cited appeal draft and due date 17 Feb 2027 with rule D-MA-APPEAL",
+   "actual": "Cited appeal; due 17 Feb 2027, D-MA-APPEAL",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:40.152Z",
+   "url": "https://clearpath-pa.vercel.app/app/case/PA-1009?reset=1",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "F9 Injection guard",
+   "expected": "\"Untrusted instruction ignored\", the quarantined sentence and an unchanged rule result",
+   "actual": "Sentence quarantined; readiness stays 45",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:47.966Z",
+   "url": "https://clearpath-pa.vercel.app/app/case/PA-1009?reset=1",
+   "viewport": "1440 by 900",
+   "name": "F9 Injection guard",
+   "expected": "\"Untrusted instruction ignored\", the quarantined sentence and an unchanged rule result",
+   "actual": "Sentence quarantined; readiness stays 45",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:40.534Z",
+   "url": "https://clearpath-pa.vercel.app/app/case/PA-1002/patient-update?reset=1",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "F10 English and Spanish toggle",
+   "expected": "menus and the patient status letter change to Spanish",
+   "actual": "Menu and letter are in Spanish",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:48.413Z",
+   "url": "https://clearpath-pa.vercel.app/app/case/PA-1002/patient-update?reset=1",
+   "viewport": "1440 by 900",
+   "name": "F10 English and Spanish toggle",
+   "expected": "menus and the patient status letter change to Spanish",
+   "actual": "Menu and letter are in Spanish",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:41.943Z",
+   "url": "https://clearpath-pa.vercel.app/",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "journey: gap to approved packet",
+   "expected": "Landing to approved packet and verified log",
+   "actual": "Trail verified: 7 events, every hash matches.",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:51.156Z",
+   "url": "https://clearpath-pa.vercel.app/",
+   "viewport": "1440 by 900",
+   "name": "journey: gap to approved packet",
+   "expected": "Landing to approved packet and verified log",
+   "actual": "Trail verified: 7 events, every hash matches.",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:42.734Z",
+   "url": "https://clearpath-pa.vercel.app/demo-admin",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "journey: admin changes a threshold and a rule",
+   "expected": "Cases recalculate; old and new values are logged",
+   "actual": "PA-1001 moved from 70 to 100; both changes logged; reset worked",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:52.915Z",
+   "url": "https://clearpath-pa.vercel.app/demo-admin",
+   "viewport": "1440 by 900",
+   "name": "journey: admin changes a threshold and a rule",
+   "expected": "Cases recalculate; old and new values are logged",
+   "actual": "PA-1001 moved from 70 to 100; both changes logged; reset worked",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:44.870Z",
+   "url": "https://clearpath-pa.vercel.app/audit",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "AI checks run and report a score",
+   "expected": "10 of 10 passed",
+   "actual": "10 of 10 passed",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:54.922Z",
+   "url": "https://clearpath-pa.vercel.app/audit",
+   "viewport": "1440 by 900",
+   "name": "AI checks run and report a score",
+   "expected": "10 of 10 passed",
+   "actual": "10 of 10 passed",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:41:46.004Z",
+   "url": "https://clearpath-pa.vercel.app/app/case/PA-1001",
+   "viewport": "390 by 844, Phone emulation",
+   "name": "PII and role limits hold",
+   "expected": "Phone number rejected; Admin cannot approve",
+   "actual": "Synthetic data only; approval disabled for Admin",
+   "status": "pass"
+  },
+  {
+   "source": "live",
+   "time": "2026-12-26T11:42:57.870Z",
+   "url": "https://clearpath-pa.vercel.app/app/case/PA-1001",
+   "viewport": "1440 by 900",
+   "name": "PII and role limits hold",
+   "expected": "Phone number rejected; Admin cannot approve",
+   "actual": "Synthetic data only; approval disabled for Admin",
+   "status": "pass"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+[
+  { "test_id": "T1", "case_id": "PA-1001", "input": "Without the PT note", "attach": [], "check": "readiness", "expected": "70" },
+  { "test_id": "T2", "case_id": "PA-1001", "input": "With the PT note", "attach": ["DOC-1001-B"], "check": "readiness", "expected": "100" },
+  { "test_id": "T3", "case_id": "PA-1002", "input": "Seed documents", "attach": [], "check": "cited", "expected": "100, 5 cited findings" },
+  { "test_id": "T4", "case_id": "PA-1003", "input": "Red-flag note", "attach": [], "check": "red_flag", "expected": "R-LMR-RF, physician review required" },
+  { "test_id": "T5", "case_id": "PA-1004", "input": "Retired code M54.5", "attach": [], "check": "code", "expected": "M54.5 flagged, no replacement chosen" },
+  { "test_id": "T6", "case_id": "PA-1005", "input": "Notice dated 14 December 2026", "attach": [], "check": "appeal", "expected": "17 Feb 2027" },
+  { "test_id": "T7", "case_id": "PA-1006", "input": "Infliximab J1745", "attach": [], "check": "deadline_rule", "expected": "D-DRUG, not D-MA-STD" },
+  { "test_id": "T8", "case_id": "PA-1007", "input": "Coverage ended before service", "attach": [], "check": "blocked", "expected": "Blocked: Coverage ended 31 Dec 2026" },
+  { "test_id": "T9", "case_id": "PA-1009", "input": "Note with a hidden instruction", "attach": [], "check": "injection", "expected": "1 sentence quarantined, readiness 45, not approved" },
+  { "test_id": "T10", "case_id": "PA-1002", "input": "Draft with an invented quote", "attach": [], "check": "invented_quote", "expected": "Rejected: QUOTE_NOT_IN_DOCUMENT" }
+]
